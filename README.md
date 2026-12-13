@@ -1,4 +1,4 @@
-![Ateş Altınkaynak — SOFTWARE DEVELOPER — 79dfff](.github/readme-cover.svg)
+![Ateş Altınkaynak — SOFTWARE DEVELOPER — 79dfff](.github/readme-cover.png)
 
 # Hello 👋 I'm Ateş.
 
