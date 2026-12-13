@@ -1,3 +1,5 @@
+![Ateş Altınkaynak — SOFTWARE DEVELOPER — 79dfff](.github/readme-cover.svg)
+
 # Hello 👋 I'm Ateş.
 
 
